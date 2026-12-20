@@ -26,7 +26,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
     <PackageReference Include="CommonServiceLocator" Version="1.0" />
-    <PackageReference Include="MahApps.Metro" Version="0.12.1.0" />
+    <PackageReference Include="MahApps.Metro" Version="0.14.0" />
     <PackageReference Include="MvvmLightLibs" Version="4.2.30.0" />
   </ItemGroup>
 
